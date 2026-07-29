@@ -1,0 +1,19 @@
+<h2>Conciertos</h2>
+<section>
+    @for (concierto of conciertos(); track $index) {
+    <article>
+        <div>
+            <p>{{concierto.nombre}}</p>
+            <p>{{concierto.lugar}}</p>
+            <p>{{concierto.fechahora}}</p>
+        </div>
+
+        <div>
+            <p>Obras</p>
+            @for (cancion of concierto.canciones; track $index) {
+            <p>{{cancion.orden}}. <a routerLink="/canciones/{{cancion.id}}">{{cancion.nombre}}</a></p>
+            }
+        </div>
+    </article>
+    }
+</section>

@@ -1,0 +1,18 @@
+:host {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+    section {
+        padding: var(--padding);
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        gap: var(--gap);
+
+        article {
+            padding: var(--padding);
+        }
+    }
+}
